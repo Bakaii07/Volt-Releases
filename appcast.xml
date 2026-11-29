@@ -3,6 +3,34 @@
   <channel>
     <title>Volt</title>
     <item>
+      <title>Volt 1.3</title>
+      <pubDate>Sun, 29 Nov 2026 00:01:20 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>
+  body { font: 13px/1.45 -apple-system, BlinkMacSystemFont, sans-serif; color: #1d1d1f; margin: 2px 4px 10px; }
+  .section { margin: 0 0 14px; }
+  .label { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .02em; color: #fff;
+           padding: 2px 9px; border-radius: 999px; margin-bottom: 6px; }
+  .new { background: #28b54a; } .improved { background: #0a7cff; } .fixed { background: #f08a00; } .other { background: #8e8e93; }
+  ul { margin: 0; padding-left: 18px; } li { margin: 3px 0; }
+  li::marker { color: #a1a1a6; }
+  p { margin: 0 0 8px; }
+  @media (prefers-color-scheme: dark) { body { color: #f5f5f7; } li::marker { color: #6e6e73; } }
+</style>
+<div class="section">
+<span class="label new">New</span>
+<ul><li>Windows-style ⌘Tab</li><li>Window pictures in the switcher</li><li>New corner shapes</li></ul></div>
+<div class="section">
+<span class="label improved">Improved</span>
+<ul><li>Redesigned Settings</li><li>Glass sliders</li><li>New Privacy page</li><li>New install window</li></ul></div>
+<div class="section">
+<span class="label fixed">Bug Fixes</span>
+<ul><li>Widget no longer disappears on right-click</li></ul></div>]]></description>
+      <enclosure url="https://github.com/Bakaii07/Volt-Releases/releases/download/v1.3/Volt-1.3.dmg" type="application/octet-stream" sparkle:edSignature="eYIRzHCo3gpawBAgHetd8qL5nNaCvnMhKc8vAFd0UN0zpLXItYD2v6Az/J2H5DixzR80ER/5fssjM24VmqhsBA==" length="33210765" />
+    </item>
+    <item>
       <title>Volt 1.2.1</title>
       <pubDate>Fri, 27 Nov 2026 17:19:07 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
